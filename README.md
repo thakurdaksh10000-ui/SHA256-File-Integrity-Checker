@@ -81,7 +81,7 @@ SHA256-File-Integrity-Checker/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/thakurdaksh10000-ui/SHA256-File-Integrity-Checker.git
 ```
 
 ### 2️⃣ Navigate to the Project Directory
