@@ -1,40 +1,64 @@
-🔐 SHA-256 File Integrity Checker
-<p align="center"> **A Python-Based Cybersecurity Project**
+# 🔐 SHA-256 FILE INTEGRITY CHECKER
 
-Monitor files, calculate SHA-256 hashes, and detect unexpected changes.
+<h3 align="center">🛡️ A Python-Based Cybersecurity Project</h3>
 
+<p align="center">
+  <b>Detect File Modifications. Verify Integrity. Strengthen Security.</b>
 </p>
 
-🚀 About the Project
-The SHA-256 File Integrity Checker is a beginner-friendly cybersecurity tool developed using Python.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Security-File%20Integrity-red?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithm-SHA--256-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+</p>
 
-It uses the SHA-256 cryptographic hashing algorithm to calculate unique hash values for files and compare them across two scans.
+---
 
-If a file is modified, the program can identify the change by comparing its original and updated hash values.
+## 📌 ABOUT THE PROJECT
 
-This project demonstrates an important cybersecurity concept: File Integrity Monitoring (FIM).
+**SHA-256 File Integrity Checker** is a Python-based cybersecurity tool designed to monitor files and detect unauthorized or unexpected modifications.
 
-✨ Key Features
-🔒 SHA-256 Hashing: Generates SHA-256 hashes for files.
+The project uses the **SHA-256 cryptographic hashing algorithm** to generate unique hash values for files and compare them across multiple scans.
 
-📁 Folder Scanning: Scans files inside a selected test folder.
+Whenever a file is modified, its hash value changes, allowing the program to identify potential integrity violations.
 
-🔍 Change Detection: Identifies modified files.
+**Core Concept:** File Integrity Monitoring (FIM).
 
-✅ Integrity Verification: Identifies files that remain unchanged.
+---
 
-🛡️ Error Handling: Handles missing or unreadable files.
+## ✨ KEY FEATURES
 
-⚡ Efficient Processing: Reads files in 4096-byte chunks.
+| Feature | Description |
+|:---|:---|
+| 🔐 SHA-256 Hashing | Generates secure SHA-256 hash values. |
+| 📁 Folder Scanning | Scans files inside a selected directory. |
+| 🔍 Change Detection | Identifies modified files through hash comparison. |
+| ✅ Integrity Verification | Detects files that remain unchanged. |
+| 🛡️ Error Handling | Handles missing and unreadable files. |
+| ⚡ Efficient Processing | Reads files in 4096-byte chunks. |
 
-🛠️ Technologies Used
-Technology	Purpose
-Python	Main programming language
-hashlib	SHA-256 hash generation
-pathlib	File and folder path handling
-VS Code	Development environment
-GitHub	Project hosting and version control
-📂 Project Structure
+---
+
+## 🛠️ TECHNOLOGIES & TOOLS
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,vscode,github" />
+</p>
+
+| Technology | Purpose |
+|:---|:---|
+| Python | Main programming language |
+| hashlib | SHA-256 hash generation |
+| pathlib | File and directory handling |
+| VS Code | Development environment |
+| Git & GitHub | Version control and project hosting |
+
+---
+
+## 📂 PROJECT STRUCTURE
+
+```text
 SHA256-File-Integrity-Checker/
 │
 ├── test_folder/
@@ -48,43 +72,60 @@ SHA256-File-Integrity-Checker/
 ├── hash_test.py
 ├── README.md
 └── .gitignore
-💻 Getting Started
-1. Clone the repository
-Open your terminal and run:
+```
 
+---
+
+## 🚀 INSTALLATION & SETUP
+
+### 1️⃣ Clone the Repository
+
+```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-Replace YOUR_GITHUB_REPOSITORY_URL with your actual GitHub repository URL.
+```
 
-2. Open the project folder
+### 2️⃣ Navigate to the Project Directory
+
+```bash
 cd SHA256-File-Integrity-Checker
-3. Make sure Python is installed
-Check your Python version:
+```
 
+### 3️⃣ Verify Python Installation
+
+```bash
 python --version
+```
+
+**Requirements:** Python 3.x
+
 No external Python packages are required. The project uses Python's built-in libraries.
 
-▶️ How to Run
-Run the main program:
+---
 
+## ▶️ HOW TO RUN
+
+Execute the main Python script:
+
+```bash
 python hash_checker.py
-The program will:
+```
 
-Scan the files inside test_folder.
+### ⚙️ Program Workflow
 
-Calculate and display their original SHA-256 hashes.
+1. Scans all files inside `test_folder`.
+2. Calculates their original SHA-256 hashes.
+3. Asks the user to modify a file.
+4. Waits for the user to save the changes.
+5. Performs another folder scan.
+6. Compares the original and updated hashes.
+7. Generates a file integrity report.
 
-Ask you to modify a file.
+---
 
-Wait for you to save the modified file and press Enter.
+## 📊 SAMPLE OUTPUT
 
-Scan the folder again.
-
-Compare the original and updated hashes.
-
-Display the integrity report.
-
-📊 Example Output
-===== FILE HASHES =====
+```text
+========== FILE HASHES ==========
 
 File: files1.txt
 SHA-256: [SHA-256 hash value]
@@ -92,64 +133,88 @@ SHA-256: [SHA-256 hash value]
 File: files2.txt
 SHA-256: [SHA-256 hash value]
 
-===== FILE INTEGRITY REPORT =====
 
-[CHANGED] files1.txt
-[UNCHANGED] files2.txt
-[UNCHANGED] files3.txt
-[UNCHANGED] files4.txt
-[UNCHANGED] files5.txt
-Note: The example above illustrates the expected report format.
+====== FILE INTEGRITY REPORT ======
 
-🧪 How to Test the Project
-Open any text file inside test_folder.
+[CHANGED]     files1.txt
+[UNCHANGED]   files2.txt
+[UNCHANGED]   files3.txt
+[UNCHANGED]   files4.txt
+[UNCHANGED]   files5.txt
 
-Change a word or add a few characters.
+===================================
+```
 
-Save the file.
+**Result:** Modified files are identified through changes in their SHA-256 hash values.
 
-Run hash_checker.py.
+---
 
-Compare the results from the first and second scans.
+## 🧪 TESTING THE PROJECT
 
-Expected result: The modified file should show [CHANGED], while files that were not modified should show [UNCHANGED].
+Follow these steps to test file integrity detection:
 
-🧠 What I Learned
-Through this project, I practised:
+1. Open any file inside `test_folder`.
+2. Modify its content.
+3. Save the changes.
+4. Execute `hash_checker.py`.
+5. Observe the integrity report.
 
-Understanding cryptographic hashing.
+**Expected Results:**
 
-Using SHA-256 with Python.
+- <code>[CHANGED]</code> — The file has been modified.
+- <code>[UNCHANGED]</code> — The file remains unchanged.
 
-Reading files in binary mode.
+---
 
-Processing files in chunks.
+## 🧠 WHAT I LEARNED
 
-Comparing hash values to detect changes.
+Working on this project helped me develop practical knowledge of:
 
-Handling file-related errors.
+- Cryptographic hashing and SHA-256.
+- File handling using Python.
+- Reading files in binary mode.
+- Processing files using chunks.
+- Comparing cryptographic hash values.
+- Exception handling in Python.
+- File Integrity Monitoring (FIM).
+- Basic cybersecurity principles.
 
-Understanding the importance of file integrity in cybersecurity.
+---
 
-🎯 Project Objective
-The main objective is to understand how cryptographic hashing can help detect file modifications and support basic file integrity monitoring.
+## 🎯 PROJECT OBJECTIVE
 
-⚖️ Ethical Use & Disclaimer
-This tool is designed for educational purposes and for monitoring files in folders that you own or have explicit permission to access.
+The primary objective of this project is to understand how cryptographic hashing can be used to verify file integrity and detect unexpected modifications.
 
-Scanning or attempting to access systems, folders, or files without authorization may be illegal.
+It demonstrates a fundamental cybersecurity technique used in file monitoring and security auditing.
 
-Always follow applicable laws and cybersecurity ethics.
+---
 
-👨‍💻 Author
-Cybersecurity Intern | Python Beginner | Aspiring Cybersecurity Professional
+## ⚖️ ETHICAL USE & DISCLAIMER
 
-Built with 💙 using Python as part of a cybersecurity learning project.
+This project is developed strictly for **educational and cybersecurity learning purposes**.
 
-⭐ If you find this project interesting, feel free to explore the code and learn how SHA-256 file integrity checking works!
+It should only be used to monitor files and directories that you own or have explicit permission to access.
 
-Thank you for visiting my project!
+**Always follow applicable laws, respect privacy, and practise responsible cybersecurity.**
 
+---
 
+## 👨‍💻 ABOUT THE AUTHOR
 
+**Cybersecurity Intern | Python Beginner | Aspiring Cybersecurity Professional**
 
+Passionate about learning cybersecurity, Python programming, and information security.
+
+<p align="center">
+  <b>💙 Built with Python | Driven by Cybersecurity</b>
+</p>
+
+---
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my repository! 🚀</b>
+</p>
